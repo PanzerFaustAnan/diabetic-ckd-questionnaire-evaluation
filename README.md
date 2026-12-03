@@ -1,6 +1,12 @@
 # Questionnaire-based classification of chronic kidney disease in diabetes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23758090.svg)](https://doi.org/10.5281/zenodo.23758090) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PanzerFaustAnan/diabetic-ckd-questionnaire-evaluation/blob/main/diabetic_ckd_questionnaire_evaluation.ipynb)
+
 One notebook, `diabetic_ckd_questionnaire_evaluation.ipynb`, produces every number, table and figure in the manuscript and its Supporting information from the public dataset.
+
+![ROC curves and ROC-AUC of the model families](paper_outputs/figures/Fig3.png)
+
+*Discrimination of the model families: ROC curves (A) and ROC-AUC with 95% CI (B). Ridge logistic regression (AUC 0.75) is statistically tied with random forest and gradient boosting, so the simplest model is the primary one.*
 
 ## Data
 
